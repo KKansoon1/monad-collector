@@ -1068,7 +1068,18 @@
     "site:brand.naver.com 에코백 이메일",
     "site:wadiz.kr/web/campaign/detail 에코백 이메일",
     "에코백 \"공동구매\" 공식몰 이메일",
-    "\"에코백\" \"대표자 이메일:\" \"통신판매업신고번호\""
+    "\"에코백\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "site:smartstore.naver.com 토퍼 이메일",
+    "site:brand.naver.com 토퍼 이메일",
+    "site:wadiz.kr/web/campaign/detail 토퍼 이메일",
+    "토퍼 \"공동구매\" 공식몰 이메일",
+    "\"토퍼\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "깔창 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 깔창 이메일",
+    "site:brand.naver.com 깔창 이메일",
+    "site:wadiz.kr/web/campaign/detail 깔창 이메일",
+    "깔창 \"공동구매\" 공식몰 이메일",
+    "\"깔창\" \"대표자 이메일:\" \"통신판매업신고번호\""
   ],
   "last_newswire_no": 1040050
 }
