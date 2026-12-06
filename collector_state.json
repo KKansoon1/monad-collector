@@ -1067,7 +1067,19 @@
     "site:brand.naver.com 로봇청소기 이메일",
     "site:wadiz.kr/web/campaign/detail 로봇청소기 이메일",
     "로봇청소기 \"공동구매\" 공식몰 이메일",
-    "\"로봇청소기\" \"대표자 이메일:\" \"통신판매업신고번호\""
+    "\"로봇청소기\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "탈모샴푸 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 탈모샴푸 이메일",
+    "site:brand.naver.com 탈모샴푸 이메일",
+    "site:wadiz.kr/web/campaign/detail 탈모샴푸 이메일",
+    "탈모샴푸 \"공동구매\" 공식몰 이메일",
+    "\"탈모샴푸\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "목마사지기 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 목마사지기 이메일",
+    "site:brand.naver.com 목마사지기 이메일",
+    "site:wadiz.kr/web/campaign/detail 목마사지기 이메일",
+    "목마사지기 \"공동구매\" 공식몰 이메일",
+    "\"목마사지기\" \"대표자 이메일:\" \"통신판매업신고번호\""
   ],
   "last_newswire_no": 1041130
 }
