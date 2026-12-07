@@ -1070,7 +1070,16 @@
     "site:smartstore.naver.com 간편식 이메일",
     "site:brand.naver.com 간편식 이메일",
     "site:wadiz.kr/web/campaign/detail 간편식 이메일",
-    "간편식 \"공동구매\" 공식몰 이메일"
+    "간편식 \"공동구매\" 공식몰 이메일",
+    "\"간편식\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "베이글 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 베이글 이메일",
+    "site:brand.naver.com 베이글 이메일",
+    "site:wadiz.kr/web/campaign/detail 베이글 이메일",
+    "베이글 \"공동구매\" 공식몰 이메일",
+    "\"베이글\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "쥐포 \"공동구매\" 공식몰 이메일",
+    "\"쥐포\" \"대표자 이메일:\" \"통신판매업신고번호\""
   ],
-  "last_newswire_no": 1038430
+  "last_newswire_no": 1038250
 }
