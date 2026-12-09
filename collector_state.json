@@ -1072,7 +1072,14 @@
     "site:smartstore.naver.com 아이크림 이메일",
     "site:brand.naver.com 아이크림 이메일",
     "site:wadiz.kr/web/campaign/detail 아이크림 이메일",
-    "아이크림 \"공동구매\" 공식몰 이메일"
+    "아이크림 \"공동구매\" 공식몰 이메일",
+    "깔창 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 깔창 이메일",
+    "site:brand.naver.com 깔창 이메일",
+    "site:wadiz.kr/web/campaign/detail 깔창 이메일",
+    "깔창 \"공동구매\" 공식몰 이메일",
+    "\"깔창\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "\"아이크림\" \"대표자 이메일:\" \"통신판매업신고번호\""
   ],
   "last_newswire_no": 1027270
 }
