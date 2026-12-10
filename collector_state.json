@@ -1068,7 +1068,18 @@
     "site:wadiz.kr/web/campaign/detail 콤부차 이메일",
     "콤부차 \"공동구매\" 공식몰 이메일",
     "\"콤부차\" \"대표자 이메일:\" \"통신판매업신고번호\"",
-    "애사비 공식몰 고객센터 이메일"
+    "애사비 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 애사비 이메일",
+    "site:brand.naver.com 애사비 이메일",
+    "site:wadiz.kr/web/campaign/detail 애사비 이메일",
+    "애사비 \"공동구매\" 공식몰 이메일",
+    "\"애사비\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "주방세제 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 주방세제 이메일",
+    "site:brand.naver.com 주방세제 이메일",
+    "site:wadiz.kr/web/campaign/detail 주방세제 이메일",
+    "주방세제 \"공동구매\" 공식몰 이메일",
+    "\"주방세제\" \"대표자 이메일:\" \"통신판매업신고번호\""
   ],
-  "last_newswire_no": 1019530
+  "last_newswire_no": 1019350
 }
