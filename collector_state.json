@@ -1073,7 +1073,13 @@
     "site:brand.naver.com 한우 이메일",
     "site:wadiz.kr/web/campaign/detail 한우 이메일",
     "한우 \"공동구매\" 공식몰 이메일",
-    "\"한우\" \"대표자 이메일:\" \"통신판매업신고번호\""
+    "\"한우\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "멸치 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 멸치 이메일",
+    "site:brand.naver.com 멸치 이메일",
+    "site:wadiz.kr/web/campaign/detail 멸치 이메일",
+    "멸치 \"공동구매\" 공식몰 이메일",
+    "\"멸치\" \"대표자 이메일:\" \"통신판매업신고번호\""
   ],
-  "last_newswire_no": 1015930
+  "last_newswire_no": 1015750
 }
