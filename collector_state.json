@@ -1072,7 +1072,14 @@
     "site:smartstore.naver.com 효소 이메일",
     "site:brand.naver.com 효소 이메일",
     "site:wadiz.kr/web/campaign/detail 효소 이메일",
-    "효소 \"공동구매\" 공식몰 이메일"
+    "효소 \"공동구매\" 공식몰 이메일",
+    "\"효소\" \"대표자 이메일:\" \"통신판매업신고번호\"",
+    "커튼 공식몰 고객센터 이메일",
+    "site:smartstore.naver.com 커튼 이메일",
+    "site:brand.naver.com 커튼 이메일",
+    "site:wadiz.kr/web/campaign/detail 커튼 이메일",
+    "커튼 \"공동구매\" 공식몰 이메일",
+    "\"커튼\" \"대표자 이메일:\" \"통신판매업신고번호\""
   ],
   "last_newswire_no": 1040410
 }
